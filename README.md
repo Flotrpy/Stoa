@@ -7,7 +7,7 @@ Stoá is a safety-first, unified security workspace for authorized IT and securi
 
 ## Current delivery stage
 
-PRs 1–2 establish the runnable foundation and central authorization layer. The stacked PR 3 desktop foundation is under final verification. Security modules are intentionally not presented as implemented yet. See `STATUS.md` and `PLAN.md` for the delivery sequence.
+All ten planned PRs are merged: the foundation and central authorization layer, the desktop client, an authorized port and service scanner, packet analysis with IDS rules, a web security scanner, a firewall simulator, endpoint monitoring, risk-analysis tools (phishing and offline password audit) and authenticated encrypted chat. **Not production-ready:** independent cryptographic review, protected code signing, clean-machine installer evidence and a production PostgreSQL restore drill are still outstanding. See `STATUS.md` for evidence and `PLAN.md` for the delivery sequence.
 
 ## Quick start
 

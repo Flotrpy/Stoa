@@ -1,28 +1,12 @@
 # Delivery status
 
-Updated: 2026-09-27
+Updated: 2026-12-15
 
 ## Current phase
 
-PR 1 — Foundation: open, green, and awaiting review.
+PRs 1–10 are all merged into `main` (see the repository's pull request history). One follow-up pull request is open: #11, "Equalize login timing for unknown emails".
 
-PR 2 — Identity and shared platform: open, green, and awaiting review.
-
-PR 3 — Desktop foundation: open, green, and awaiting review.
-
-PR 4 — Port and service scanner: open, green, and awaiting review.
-
-PR 5 — Packet analysis and IDS: open, green, and awaiting review.
-
-PR 6 — Web security scanner: open, green, and awaiting review.
-
-PR 7 — Firewall simulator: open, green, and awaiting review.
-
-PR 8 — Endpoint monitoring: open, green, and awaiting review.
-
-PR 9 — Risk-analysis tools: open, green, and awaiting review.
-
-PR 10 — Secure chat and release hardening: open, green, and awaiting review.
+What remains is not code. Production claims stay blocked on independent cryptographic review, protected code signing, clean-machine installer evidence and a production PostgreSQL restore drill (see the PR 10 note below).
 
 ## Repository inspection
 
@@ -34,9 +18,7 @@ PR 10 — Secure chat and release hardening: open, green, and awaiting review.
 
 ## Scope truth
 
-Foundation, central identity/authorization, and desktop connection capabilities are implemented on stacked, unmerged branches. Security modules, secure chat, native installers, and production operations remain scheduled for PRs 4–10. Disabled future navigation items identify the planned information architecture without pretending those workflows exist.
-
-PR 2 now implements the central identity and authorization layer, but it is not yet merged. Security-module execution remains absent; only authorization-gated job metadata can be queued.
+Foundation, identity and authorization, the desktop client, the port/service scanner, packet analysis and IDS, the web security scanner, the firewall simulator, endpoint monitoring, risk-analysis tools and authenticated encrypted chat are implemented and merged. The per-PR notes below describe what each one delivered and its boundaries.
 
 PR 3 adds first-run connection, secure token storage, endpoint enrollment, background API work, authenticated realtime transport, crash-safe local preferences, safe offline metadata queueing, explicit connectivity state, settings, and light/dark themes. It stores no passwords, raw evidence, capture data, private keys, or plaintext chat.
 
