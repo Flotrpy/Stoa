@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, ubuntu-latest]
+        os: [windows-latest, ubuntu-24.04]
     env:
       QT_QPA_PLATFORM: offscreen
     steps:
@@ -45,7 +45,7 @@ jobs:
 
   compose:
     name: Compose configuration
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
       - name: Validate Compose model
@@ -53,7 +53,7 @@ jobs:
 
   postgres-migrations:
     name: PostgreSQL migration cycle
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       postgres:
         image: postgres:17.6-alpine
